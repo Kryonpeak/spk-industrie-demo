@@ -1,2 +1,3 @@
-# spk-industrie-demo
-SPK INDUSTRIE — uniforms and safety equipment storefront demo.
+# SPK INDUSTRIE — public demonstration
+
+Compiled website demonstration for the KryonPeak portfolio. No production services or live transactions.
